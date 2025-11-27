@@ -1,0 +1,172 @@
+==============================================
+  SERVICEHUB - ALL-IN-ONE SERVICE MARKETPLACE
+==============================================
+
+📱 A React Native app combining features of Uber, LinkedIn, and UrbanCompany
+for connecting customers with local service providers.
+
+==============================================
+INSTALLATION & SETUP
+==============================================
+
+1. INSTALL DEPENDENCIES
+   Run in your terminal:
+   
+   npm install
+   
+   or
+   
+   yarn install
+
+2. SETUP GOOGLE MAPS (Already configured with your API key)
+   Your API key is already configured in:
+   - app.json (for Android)
+   - src/config/constants.js
+   
+   API Key: AIzaSyAxMgnXoxrM55S8YvY-1FEf6FvI_rVPtRA
+
+3. START THE APP
+   
+   npx expo start
+   
+   Then:
+   - Scan QR code with Expo Go app on your phone
+   - Press 'a' for Android emulator
+   - Press 'i' for iOS simulator
+
+==============================================
+APP FEATURES
+==============================================
+
+FOR CUSTOMERS:
+✅ Browse 5 service categories (Rides, Home Services, Errands, Food, Professional)
+✅ View providers on interactive map with radius filtering
+✅ LinkedIn-style provider profiles with bio, skills, portfolio
+✅ Direct call functionality
+✅ Real-time tracking of service providers
+✅ Booking history and management
+✅ Beautiful Material Design UI with animations
+
+FOR SERVICE PROVIDERS:
+✅ Dashboard with earnings, ratings, and stats
+✅ Toggle availability online/offline
+✅ Manage job requests (accept/reject)
+✅ Profile management with services and portfolio
+✅ View recent activity and earnings
+
+==============================================
+APP STRUCTURE
+==============================================
+
+├── App.js (Main entry point)
+├── src/
+│   ├── config/
+│   │   ├── theme.js (Material Design theme)
+│   │   └── constants.js (Categories, mock data)
+│   ├── context/
+│   │   └── AuthContext.js (Authentication state)
+│   ├── navigation/
+│   │   ├── AppNavigator.js (Main navigation)
+│   │   ├── MainTabNavigator.js (Customer tabs)
+│   │   └── ProviderTabNavigator.js (Provider tabs)
+│   └── screens/
+│       ├── Auth/ (Welcome, Login, Register)
+│       ├── Customer/ (Home, Map, Profile, Tracking, Bookings)
+│       └── Provider/ (Dashboard, Jobs, Profile)
+
+==============================================
+KEY TECHNOLOGIES
+==============================================
+
+✅ React Native with Expo
+✅ React Navigation (Stack + Bottom Tabs)
+✅ React Native Paper (Material Design)
+✅ React Native Maps (Google Maps)
+✅ Expo Location (GPS tracking)
+✅ React Native Animatable (Smooth animations)
+✅ AsyncStorage (Local data persistence)
+
+==============================================
+HOW TO USE
+==============================================
+
+1. FIRST TIME:
+   - Open app -> Welcome screen
+   - Choose "I need a service" (Customer) or "I provide services" (Provider)
+   - Register with your details
+   - Login
+
+2. AS CUSTOMER:
+   - Select service category on home screen
+   - View providers on map
+   - Adjust search radius (1-50km)
+   - Click marker to view provider profile
+   - Contact provider directly or start tracking
+   - Manage bookings in Bookings tab
+
+3. AS PROVIDER:
+   - Toggle availability online/offline
+   - View job requests in Jobs tab
+   - Accept or reject jobs
+   - Update your profile with services and portfolio
+   - Track earnings and ratings on dashboard
+
+==============================================
+CUSTOMIZATION
+==============================================
+
+To modify categories:
+- Edit src/config/constants.js -> SERVICE_CATEGORIES
+
+To change theme colors:
+- Edit src/config/theme.js
+
+To add more mock providers:
+- Edit src/config/constants.js -> MOCK_PROVIDERS
+
+==============================================
+FUTURE ENHANCEMENTS (Optional)
+==============================================
+
+- Backend API integration (Firebase/Node.js)
+- Real-time chat between customer and provider
+- Payment gateway integration
+- Push notifications
+- Advanced filtering (price, rating, distance)
+- Reviews and ratings system
+- Provider verification system
+- In-app navigation to provider location
+- Booking history analytics
+
+==============================================
+TROUBLESHOOTING
+==============================================
+
+Issue: Map not showing
+Fix: Make sure location permissions are granted
+
+Issue: Icons not showing
+Fix: Clear cache: expo start -c
+
+Issue: Dependencies error
+Fix: Delete node_modules and run: npm install
+
+Issue: Expo Go connection issues
+Fix: Make sure phone and computer are on same network
+
+==============================================
+SUPPORT & DOCUMENTATION
+==============================================
+
+Expo Documentation: https://docs.expo.dev
+React Navigation: https://reactnavigation.org
+React Native Paper: https://callstack.github.io/react-native-paper
+
+==============================================
+
+Built with ❤️ for empowering local communities
+
+==============================================
+
+
+

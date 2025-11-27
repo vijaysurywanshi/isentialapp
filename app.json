@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "ServiceHub",
+    "slug": "servicehub-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.servicehub.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "This app needs your location to show nearby service providers.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "This app needs your location to provide real-time tracking."
+      }
+    },
+    "android": {
+      "package": "com.servicehub.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ],
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyAxMgnXoxrM55S8YvY-1FEf6FvI_rVPtRA"
+        }
+      }
+    },
+    "web": {},
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow ServiceHub to use your location to find nearby service providers."
+        }
+      ]
+    ]
+  }
+}
+
